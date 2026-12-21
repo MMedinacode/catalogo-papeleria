@@ -1,0 +1,648 @@
+﻿Cada foto se llama con el numero del producto.
+Para cambiar una, guarda la nueva con el mismo nombre (por ejemplo 509.jpg), cuadrada y en JPG.
+
+0.jpg	10 llavero álbum fotos PVC
+1.jpg	4 unidades set mini cuadros
+2.jpg	6 unidades identificador de mochila
+3.jpg	3 unidades botellas deportivas
+4.jpg	Estuche ecológico 6 lápices gráfico
+5.jpg	10 unidades set lápiz pastel para personalizar
+6.jpg	4 unidades lápices mix colores paz y amor
+7.jpg	4 unidades lápices mix colores me gusta
+8.jpg	4 unidades lápices blancos me gusta
+9.jpg	10 unidades luces hada multicolor
+10.jpg	10 unidades luces hada calidas
+11.jpg	20 dijes 2027 en acrílico espejado
+12.jpg	5 unidades set botella flexible color blanca
+13.jpg	Vasos plástico duro con bombilla color morado (5 unidades)
+14.jpg	Vasos plástico duro con bombilla color rosado (5 unidades)
+15.jpg	Vasos plástico duro con bombilla color negro (5 unidades)
+16.jpg	Vasos plástico duro con bombilla color transparente empavonado (5 unidades)
+17.jpg	5 unidades frisbee plegable sublimable
+18.jpg	25 unidades argollas con clip
+19.jpg	5 unidades set abanico blanco PVC para personalizar con DTF UV
+20.jpg	Set cerámina 5x5 imán
+21.jpg	5 unidades galvano hexagonal de acrílico base 3D color lila
+22.jpg	5 unidades galvano hexagonal de acrílico base 3D color menta
+23.jpg	5 unidades galvano hexagonal de acrílico base 3D color rosado
+24.jpg	5 unidades galvano hexagonal de acrílico base 3D color blanco
+25.jpg	5 unidades galvano corazón de acrílico base 3D color lila
+26.jpg	5 unidades galvano corazón de acrílico base 3D color menta
+27.jpg	5 unidades galvano corazón de acrílico base 3D color rosada
+28.jpg	5 unidades galvano corazón de acrílico base 3D color blanco
+29.jpg	5 unidades galvano círcular de acrílico base 3D color lila
+30.jpg	5 unidades galvano círcular de acrílico base 3D color menta
+31.jpg	5 unidades galvano círcular de acrílico base 3D color rosada
+32.jpg	5 unidades galvano círcular de acrílico base 3D color blanco
+33.jpg	5 unidades set estuches loneta sublimable
+34.jpg	10 unidades luces hada frías
+35.jpg	12 unidades cajita de cartón blanco para tazones 11oz
+36.jpg	25 unidades encendedores para personalizar
+37.jpg	10 unidades mouse pad 18x22 cm sublimable
+38.jpg	5 unidades set abanico PVC para personalizar con DTF UV
+39.jpg	6 unidades galvano corazón pedestal de acrílico
+40.jpg	6 unidades galvano hexagonal pedestal de acrílico
+41.jpg	6 unidades galvano círcular pedestal de acrílico
+42.jpg	Vasos plástico duro con bombilla color transparente empavonado (5 unidades)
+43.jpg	Vasos plástico duro con bombilla color celeste (5 unidades)
+44.jpg	Vasos plástico duro con bombilla color rosado (5 unidades)
+45.jpg	24 unidades llavero acrílico camiseta porta foto
+46.jpg	12 porta billetes acrílico transparente + DTF navidad y cinta decorativa
+47.jpg	Copa cóctel 550cc color blanco perlado para personalizar con DTF UV (6 unidades)
+48.jpg	30 unidades soporte de lápiz gordito 3D
+49.jpg	12 unidades llavero acrílico camiseta porta foto
+50.jpg	10 unidades set medallas estrella acrílica oro
+51.jpg	Set 6 mini paleta tutsy pop
+52.jpg	50 metros cinta raso negro borde de oro para medallas
+53.jpg	100 unidades bolsa packing holográfica 12x20 cm.
+54.jpg	100 unidades bolsa packing holográfica 10x15 cm.
+55.jpg	100 unidades bolsa packing holográfica 9x12 cm.
+56.jpg	100 unidades bolsa packing holográfica 7x10 cm.
+57.jpg	Set vaso extra duro plateado (6 unidades)
+58.jpg	Set vaso extra duro dorado (6 unidades)
+59.jpg	Copa cóctel 550cc color plateado para personalizar con DTF UV (6 unidades)
+60.jpg	Copa cóctel 550cc color dorado para personalizar con DTF UV (6 unidades)
+61.jpg	10 unidades bolsillo PVC tamaño 14x21 para encuadernación
+62.jpg	12 unidades llavero acrílico redondo porta foto
+63.jpg	Set de 3 destapadores imantados color azul/rojo/blanco
+64.jpg	Set de 3 destapadores imantados color azul
+65.jpg	Set de 3 destapadores imantados color rojo
+66.jpg	Copa cóctel 550cc color transparente cristal para personalizar con DTF UV (6 unidades)
+67.jpg	Copa cóctel 550cc color celeste para personalizar con DTF UV (6 unidades)
+68.jpg	Cinta lanyard sublimable 2 cm
+69.jpg	Vasos plásticos tipo cafetero extra duro mix colores 500 ml (7 unidades)
+70.jpg	Vasos plásticos tipo cafetero extra duro color azul 500 ml (5 unidades)
+71.jpg	Vasos plásticos tipo cafetero extra duro color morado 500 ml (5 unidades)
+72.jpg	Vasos plásticos tipo cafetero extra duro color menta 500 ml (5 unidades)
+73.jpg	Vasos plásticos tipo cafetero extra duro color rosado 500 ml (5 unidades)
+74.jpg	Set vaso extra duro transparente empavonado (6 unidades)
+75.jpg	Copa cóctel 550cc color transparente empavonado para personalizar con DTF UV (6 unidades)
+76.jpg	Copa cóctel 550cc color rojo para personalizar con DTF UV (6 unidades)
+77.jpg	Copa cóctel 550cc color azul para personalizar con DTF UV (6 unidades)
+78.jpg	Copa cóctel 550cc color morado para personalizar con DTF UV (6 unidades)
+79.jpg	Copa cóctel 550cc color rosado para personalizar con DTF UV (6 unidades)
+80.jpg	5 unidades set organizador corazón colores
+81.jpg	Espirales 29 mm paso 4:1 tonos pasteles
+82.jpg	10 metros cinta raso rosada para medallas
+83.jpg	10 metros cinta raso roja para medallas
+84.jpg	10 metros cinta raso amarillo dorado para medallas
+85.jpg	10 metros cinta raso azul para medallas
+86.jpg	Foamy moldeables mix colores
+87.jpg	10 unidades puzzle sublimable A4
+88.jpg	Cinta espiga poliéster 3 cm / 20 metros
+89.jpg	Cinta espiga poliéster 2,5 cm / 20 metros
+90.jpg	4 bolígrafos tinta azul 1 mm
+91.jpg	8 unidades set porta calcetines personalizables
+92.jpg	8 unidades set porta corbatas personalizables
+93.jpg	25 bolígrafos medio cuerpo transparente para personalizar con papel interior
+94.jpg	12 unidades set lápices colores para personalizar con tabla periódica
+95.jpg	Vasos acrílicos tendencia mix de colores (5 unidades)
+96.jpg	12 unidades set de espejos personalizables color negro
+97.jpg	Vasos plásticos xl 650 ml (12 unidades)
+98.jpg	Vasos plásticos mediano 350 ml (12 unidades)
+99.jpg	6 pares patuflas sublimables
+100.jpg	10 unidades exhibidor manicure acrílico transparente
+101.jpg	10 unidades exhibidor manicure acrílico sublimable
+102.jpg	12 set tag acrílico transparente para personalizar
+103.jpg	4 unidades set estuches tonos pasteles
+104.jpg	12 unidades regla 30 cm transparente
+105.jpg	12 unidades regla 20 cm transparente
+106.jpg	8 unidades set plumones pizarra para personalizar
+107.jpg	Set de cintas para encuadernación y manualidades
+108.jpg	10 unidades porta credencial vertical
+109.jpg	60 unidades barra de silicona 7 mm
+110.jpg	10 unidades porta credenciales
+111.jpg	Set de joyeros (8 unidades)
+112.jpg	6 unidades set porta cepillo escolar
+113.jpg	5 unidades set destacador forma de flor personalizable
+114.jpg	12 unidades set de espejos personalizables color blanco
+115.jpg	10 unidades set lápices blanco flaquito para personalizar
+116.jpg	25 set acrílico sublimable para lonchera
+117.jpg	25 set acrílico transparente para lonchera
+118.jpg	25 set acrílico sublimable para mochila
+119.jpg	25 unidades set acrílico transparente para mochila
+120.jpg	12 unidades llavero acrílico corazón porta foto
+121.jpg	Set de 12 llaveros acrílicos con destapador
+122.jpg	12 set de cubiertos para personalizar
+123.jpg	12 bolígrafos cuerpo blanco clips colores para personalizar
+124.jpg	20 dijes 2026 en acrílico espejado
+125.jpg	12 unidades set de espejos personalizables
+126.jpg	12 unidades bolsita dulcera sublimable
+127.jpg	50 unidades birrete acrílico color negro
+128.jpg	12 unidades paletas acrílicas corazón
+129.jpg	20 metros de elástico plano glitter y unicolor
+130.jpg	12 esfera plana acrílica transparente 8cm
+131.jpg	Cajita sublimable multiuso
+132.jpg	3 tazón sublimable base de corcho y tapa 13oz
+133.jpg	5 paquetes foil rainbow térmico 32cm x 1mt
+134.jpg	5 paquetes foil blue star térmico 32cm x 1mt
+135.jpg	20 kit de encuadernación 10x20 cm. (tapas más grandes que las hojas)
+136.jpg	20 kit de encuadernación tamaño college (tapas más grandes que las hojas)
+137.jpg	50 unidades credenciales acrílicas sublimables
+138.jpg	5 paquetes foil plateado térmico 32cm x 1mt
+139.jpg	20 kit de encuadernación tamaño college - tapas igual que las hojas
+140.jpg	20 kit de encuadernación 10x20 cm. (tapas iguales a las hojas)
+141.jpg	5 paquetes foil dorado térmico 32cm x 1mt
+142.jpg	50 corazón acrílico para llavero
+143.jpg	6 botella cantimplora color pastel
+144.jpg	1 metro de lámina imán
+145.jpg	100 argollas llavero plateadas
+146.jpg	25 lanyard blanco de poliéster 2 cm de ancho
+147.jpg	25 lanyard negro de poliéster 2 cm de ancho
+148.jpg	5 cartón piedra 27,5x38 cm / 1,5mm espesor
+149.jpg	10 caja para tarjeta de presentación
+150.jpg	50 medallas acrílico cristal 6,5 cm
+151.jpg	50 llaveros porta foto acrílico
+152.jpg	25 llaveros porta foto acrílico
+153.jpg	10 tazón sublimable mágico
+154.jpg	100 unidades pasa elástico 2,5 cm acrílico mix colores glitter
+155.jpg	20 kit de encuadernación tamaño B5 tapas más grandes que las hojas
+156.jpg	20 kit de encuadernación tamaño A5 tapas más grandes que las hojas
+157.jpg	20 kit de encuadernación tamaño A6 tapas más grandes que las hojas
+158.jpg	50 unidades soporte de lápiz 3D
+159.jpg	100 unidades pasa elástico 2,5 cm acrílico blanco sublimable
+160.jpg	50 unidades círculo 6 cm para llavero blanco sublimable
+161.jpg	50 unidades círculo 5 cm para llavero transparente
+162.jpg	50 unidades círculo 5 cm para llavero blanco sublimable
+163.jpg	50 unidades círculo acrílico 5 cm para llavero rosado glitter
+164.jpg	25 palitos topper acrílico 20 cm transparente
+165.jpg	50 pasa elástico flor acrílico metalizado
+166.jpg	25 lanyard rosado de poliéster 2 cm de ancho
+167.jpg	10 metros vinilo decorativo blanco
+168.jpg	5 metros vinilo decorativo blanco
+169.jpg	20 kit de encuadernación tamaño B5 tapas iguales a las hojas
+170.jpg	20 kit de encuadernación tamaño A5 tapas iguales a las hojas
+171.jpg	20 kit de encuadernación tamaño A6 tapas iguales a las hojas
+172.jpg	50 unidades credenciales MDF sublimable doble cara
+173.jpg	50 medallas acrílicas blancas sublimable 6,5 cm
+174.jpg	1 caja micas de termolaminado tamaño oficio
+175.jpg	2 cajas micas de termolaminado tamaño carta
+176.jpg	12 unidades bolígrafos gel 3 en 1 sublimables colores surtidos
+177.jpg	3 set de tintas genéricas
+178.jpg	6 tapete de corte genérico 30x30 cm
+179.jpg	4 resma laminado en frío A4 holográfico mix N° 3
+180.jpg	4 resma laminado en frío A4 holográfico mix N° 2
+181.jpg	4 resma laminado en frío A4 holográfico efecto stars
+182.jpg	4 resma laminado en frío A4 holográfico efecto bat
+183.jpg	4 resma laminado en frío A4 holográfico efecto xmas snow
+184.jpg	4 resma laminado en frío A4 holográfico efecto windmill
+185.jpg	4 resma laminado en frío A4 holográfico efecto corazones
+186.jpg	4 resma laminado en frío A4 holográfico efecto butterfly
+187.jpg	4 resma laminado en frío A4 matte
+188.jpg	4 resma laminado en frío A4 holográfico efecto vidrio roto
+189.jpg	50 metros laminado en frío mate 30 cm
+190.jpg	50 metros laminado en frío glossy 30 cm
+191.jpg	20 metros laminado en frío mate 30 cm
+192.jpg	36 porta tazones sublimables para 11oz
+193.jpg	10 metros laminado en frío mate 30 cm
+194.jpg	10 metros laminado en frío glossy 30 cm
+195.jpg	Kit Cinch inicial redonda o cuadrada
+196.jpg	Kit de sublimación para tazas
+197.jpg	Kit inicio Portrait 4
+198.jpg	Portrait 4
+199.jpg	Kit estampadora + impresora Epson ecotank
+200.jpg	Kit full sublimación
+201.jpg	Kit inicial estampadora de tazones
+202.jpg	Kit encuadernadora Spyra inicial lila o turquesa
+203.jpg	Kit Cinch redonda o cuadrada con guillotina A3
+204.jpg	Cameo 5 alpha color blanca
+205.jpg	Kit estampadora de tumbler 30oz
+206.jpg	Kit inicio Cameo 5 alpha
+207.jpg	Kit inicio Portrait 4 + impresora para papelería
+208.jpg	Kit Cinch full encuadernación guillotina, Cinch redonda o cuadrada
+209.jpg	Kit encuadernadora inicial redonda o cuadrada
+210.jpg	Kit full encuadernación, Spyra lila o turquesa
+211.jpg	Kit súper emprendedora Cameo 5 alpha
+212.jpg	Súper kit emprende
+213.jpg	Súper kit full encuadernadora Spyra + impresora Canon para papelería
+214.jpg	Kit full encuadernadora redonda o cuadrada
+215.jpg	Kit full emprendedora Cameo 5 alpha + estampados
+216.jpg	Papel fotográfico adhesivo A4 Lily - 135gr verde
+217.jpg	Papel fotográfico glossy A4 115gr 100 hojas
+218.jpg	Papel fotográfico glossy A4 135 gr 100 hojas
+219.jpg	Papel fotográfico glossy A4 230 gr 100 hojas
+220.jpg	Papel fotográfico glossy A4 180 gr 100 hojas
+221.jpg	Papel fotográfico glossy A4 200 gr 100 hojas
+222.jpg	Resma A3 papel fotográfico 115gr 100 hojas - Lily
+223.jpg	Papeles decorativos doble cara - colección N° 1
+224.jpg	Papeles decorativos doble cara - colección N° 4
+225.jpg	Papeles decorativos doble cara - colección N° 6
+226.jpg	Papeles decorados colección candies
+227.jpg	Papeles decorativos doble cara - colección N° 5
+228.jpg	Papeles decorativos doble cara - colección N° 7
+229.jpg	Papeles decorados colección japón
+230.jpg	Papeles decorativos doble cara - colección N° 2
+231.jpg	Papeles decorativos doble cara - colección N° 19
+232.jpg	Papeles decorativos doble cara - colección N° 17
+233.jpg	Papeles decorativos doble cara - colección N° 9
+234.jpg	Papeles decorativos doble cara - colección N° 18
+235.jpg	Papeles decorativos doble cara - colección N° 13
+236.jpg	Papeles decorados colección N° 2 pascua
+237.jpg	Papeles decorativos doble cara - colección N° 20
+238.jpg	Papel decorativo doble cara - colección N° 12
+239.jpg	Papeles decorativos doble cara - colección N° 3
+240.jpg	Papeles decorativos doble cara - colección N° 14
+241.jpg	Papeles decorativos doble cara - colección N° 8
+242.jpg	Papeles decorados colección N° 1 pascua
+243.jpg	Papeles decorativos doble cara - colección N° 16
+244.jpg	Papeles decorativos doble cara - colección N° 15
+245.jpg	Papeles decorativos doble cara - colección N° 11
+246.jpg	Papeles decorados colección animales
+247.jpg	Papeles decorativos doble cara - colección N° 10
+248.jpg	Papeles decorados colección infantil
+249.jpg	Opalina hilada tamaño oficio
+250.jpg	Opalina lisa tamaño carta
+251.jpg	Opalina lisa tamaño oficio
+252.jpg	Opalina hilada tamaño carta
+253.jpg	Cartulina española 200gr por pliego
+254.jpg	Cartulina metálica por pliego
+255.jpg	Cartulina glitter por pliego
+256.jpg	Set pliegos de cartulinas metalizadas
+257.jpg	Lámina de imán 30x30
+258.jpg	Láminas de acetato
+259.jpg	Cutter retráctil - skole
+260.jpg	Palito topper acrílico 19.5cm
+261.jpg	Tijeras zig zag 23 cm
+262.jpg	Tijeras multiusos
+263.jpg	Corchetera metálica largo alcance
+264.jpg	Papel picado colores
+265.jpg	Adhesivo universal blok 250 gr
+266.jpg	Adhesivo universal ad90 20ml transparente - artel
+267.jpg	Solvente diluyente 100ml - Acrilex
+268.jpg	Pegamento reposicionable para tapete 37 grs. - Acrilex
+269.jpg	Cola para encuadernar 1kg
+270.jpg	Thinner 100ml - Acrilex
+271.jpg	Pegamento reposicionable para tapete 250 grs. - Acrilex
+272.jpg	Cuchilla autoajustable Silhouette
+273.jpg	Mat de corte 30x30 Silhouette
+274.jpg	Mat de corte Portrait 4
+275.jpg	Mat de corte genérico 30 x 30 cm
+276.jpg	Mat de corte 30x60 Silhouette
+277.jpg	Mat de corte rosado 30x60 Lily
+278.jpg	Pack promo 2 mat de corte rosado 30x60 Lily
+279.jpg	Mat de corte A5 color morado
+280.jpg	Mat de corte A5 color menta
+281.jpg	Mat de corte A5 color azul
+282.jpg	Base de corte A3 color azul
+283.jpg	Laminadora Spyra - tamaño A4
+284.jpg	Encuadernadora Spyra turquesa paso 2:1 (perforación cuadrada)
+285.jpg	Encuadernadora Spyra paso 2:1 (perforación redonda)
+286.jpg	Laminadora Lily - tamaño A3
+287.jpg	Espiralera celeste (perfora cartón) - Spyra
+288.jpg	Laminadora + guillotina trio 330 Spyra
+289.jpg	Pack promocional encuadernadora Spyra turquesa + lila paso 2:1 (perforación cuadrada y redonda)
+290.jpg	Laminadora A3 rosada / morada Lily
+291.jpg	Guillotina 30 x 30 - Spyra
+292.jpg	Guillotina A3
+293.jpg	Paper trimmer
+294.jpg	Tablero plegador - hoby
+295.jpg	Tabla multiusos recorta y marca Spyra
+296.jpg	Kit de encuadernación tamaño A6 - tapas iguales a las hojas
+297.jpg	Kit de encuadernación tamaño A6 - tapas más grandes que las hojas
+298.jpg	Cartón piedra tamaño A6
+299.jpg	Kit de encuadernación tamaño A5 - tapas iguales a las hojas
+300.jpg	Kit de encuadernación tamaño A5 - tapas más grandes que las hojas
+301.jpg	Cartón piedra tamaño A5
+302.jpg	Kit de encuadernación tamaño B5 - tapas iguales a las hojas
+303.jpg	Kit de encuadernación tamaño B5 - tapas más grandes que las hojas
+304.jpg	Cartón piedra tamaño B5
+305.jpg	Kit de encuadernación 10x20 cm. (tapas iguales a las hojas)
+306.jpg	Kit de encuadernación 10x20 cm. (tapas más grandes que a las hojas)
+307.jpg	Kit de encuadernación tamaño college - tapas iguales que las hojas
+308.jpg	Kit de encuadernación tamaño college - tapas más grandes que las hojas
+309.jpg	Resma papel bond 105 grs. tamaño A5 / 100 hojas
+310.jpg	Resma papel bond 105 grs. tamaño B5 / 100 hojas
+311.jpg	Resma papel bond 105 grs. tamaño A6 / 100 hojas
+312.jpg	Set 5 unidades anillo metálico paso 2:1 de 22mm
+313.jpg	Set 5 unidades anillo metálico 16mm
+314.jpg	Set 5 unidades anillo metálico 25mm
+315.jpg	Set 5 unidades anillo metálico paso 2:1 de 32mm
+316.jpg	Set 5 unidades anillo metálico paso 2:1 de 19mm
+317.jpg	Set 5 unidades anillo metálico paso 2:1 de 28mm
+318.jpg	Set 11 discos para encuadernación rosado 32mm - Spyra
+319.jpg	Set 11 discos para encuadernación blanco 32mm - Spyra
+320.jpg	Set 11 discos para encuadernación celeste 32mm - Spyra
+321.jpg	Set 11 discos para encuadernación negro 32mm - Spyra
+322.jpg	Set 11 discos para encuadernación rojo 32mm - Spyra
+323.jpg	Set 11 discos para encuadernación naranja 32mm - Spyra
+324.jpg	Set 11 discos para encuadernación amarillo 32mm - Spyra
+325.jpg	Paleta para laminado en frío 10 cm
+326.jpg	Paleta para laminado xl - 22 cm
+327.jpg	Paleta para laminado xxl - 30 cm
+328.jpg	Abridor de anillos
+329.jpg	Tableta de luz
+330.jpg	Ojetilladora manual
+331.jpg	Prensa de madera para encuadernación
+332.jpg	Alicate punta plana
+333.jpg	Perforadora para goma eva flor 2.54cm - adix
+334.jpg	Perforadora súper punch corazón 2.54cm - adix
+335.jpg	Perforadora de flor (7.62 cm) - adix
+336.jpg	Perforadora de esquina tribal 2.54cm - adix
+337.jpg	Perforadora puzzle 3.3cm - adix
+338.jpg	Mini perforadora doble perforación - pointer
+339.jpg	Perforadora mariposa 3D tamaño 1,2" - adix
+340.jpg	Perforadora de flores (7.62 cm) - adix
+341.jpg	Perforadora etiquetas corte recto - adix
+342.jpg	Remachadora manual para broches plásticos color rosado
+343.jpg	Perforadora cartón para aros
+344.jpg	Perforadora súper punch pestañas 3.8cm - adix
+345.jpg	Perforadora etiquetas corte recto - Spyra
+346.jpg	Rodillo de lino de 10 cm.
+347.jpg	Redondeador de esquinas r4 color blanco
+348.jpg	Redondeador de esquinas r4 color menta
+349.jpg	Redondeador de esquinas r4 color rosado
+350.jpg	Redondeador de esquinas r4 color negro
+351.jpg	Herraje 3 anillas mini color celeste para encuadernación
+352.jpg	Herraje 3 anillas mini color blanco para encuadernación
+353.jpg	Herraje 3 anillas mini color lila para encuadernación
+354.jpg	Herraje 3 anillas mini color rosado para encuadernación
+355.jpg	Herraje 2 anillas color rosado para encuadernación
+356.jpg	Herraje 2 anillas color blanco para encuadernación
+357.jpg	Herraje 3 anillas color plateado 24cm para encuadernación
+358.jpg	Herraje 3 anillas color blanco 21cm para encuadernación
+359.jpg	Herraje 6 anillas color plateado para encuadernación
+360.jpg	Herraje 6 anillas color amarillo para encuadernación
+361.jpg	Herraje 6 anillas color negro para encuadernación
+362.jpg	Herraje 6 anillas color rosado para encuadernación
+363.jpg	Herraje 6 anillas color lila para encuadernación
+364.jpg	Herraje 6 anillas color celeste para encuadernación
+365.jpg	Herraje 6 anillas color blanco para encuadernación
+366.jpg	Troquel manual para herrajes de 2 y 4 anillas a la vista
+367.jpg	Troquel manual para herrajes de 3 anillas a la vista
+368.jpg	Kit herramienta de golpe para broches doble cabeza
+369.jpg	Martillo para herrajes
+370.jpg	Set full herrajes (herramientas de golpe)
+371.jpg	Mix de elástico plano 5m
+372.jpg	Pack 10 esquineros
+373.jpg	Surtido de ojetillos
+374.jpg	Elástico plano color negro - 10 mts.
+375.jpg	Elástico plano color rosado - 10 mts.
+376.jpg	Elástico plano color menta - 10 mts.
+377.jpg	Elástico plano glitter color platinado - 10 mts.
+378.jpg	Elástico plano color fucsia - 10 mts.
+379.jpg	Elástico plano color lila - 10 mts.
+380.jpg	Elástico plano glitter color rosado - 10 mts.
+381.jpg	Elástico plano glitter color amarillos dorado - 10 mts.
+382.jpg	Elástico plano glitter color rojo - 10 mts.
+383.jpg	Elástico plano glitter color azul - 10 mts.
+384.jpg	Elástico plano color azul - 10 mts.
+385.jpg	Elástico plano color morado - 10 mts.
+386.jpg	Elástico plano glitter color azul claro - 10 mts.
+387.jpg	Elástico plano glitter color cobrizo - 10 mts.
+388.jpg	Set porta lápiz para agenda
+389.jpg	Set porta lápiz para agenda 6 mm de diámentro
+390.jpg	Set porta lápiz para agenda 6mm diámetro
+391.jpg	Metro foil térmico dorado 1 metro
+392.jpg	Metro foil térmico star blue 1 metro
+393.jpg	Metro foil térmico rainbow 1 metro
+394.jpg	Foil térmico plateado - 1 metro
+395.jpg	Set esquineros para cartonaje - 2 unidades
+396.jpg	Set 2 cinta doble contacto con espuma medidas
+397.jpg	Cinta doble contacto plana 6 mm
+398.jpg	Cinta doble contacto plana 9 mm
+399.jpg	Cinta doble contacto plana 18 mm
+400.jpg	Masking tape 1,8 mm (cinta de papel)
+401.jpg	Cinta adhesiva invisible - pointer
+402.jpg	Set de caimanes / cocodrilos para decoración
+403.jpg	Set de 4 tintas genéricas
+404.jpg	Doble faz por metro
+405.jpg	Soporte lápiz tipo clips
+406.jpg	Set porta lápiz gordito para agenda 11 mm de diámentro
+407.jpg	Masking tape 1,2 mm (cinta de papel)
+408.jpg	Masking tape 24 mm (cinta de papel)
+409.jpg	Masking tape 36 mm (cinta de papel)
+410.jpg	Masking tape 48 mm (cinta de papel)
+411.jpg	Cinta doble contacto plana 12 mm
+412.jpg	Cinta doble contacto plana 24 mm
+413.jpg	Cinta doble contacto plana 36 mm
+414.jpg	Cinta doble contacto plana 48 mm
+415.jpg	Cinta doble contacto con espuma 12 mm
+416.jpg	Cinta doble contacto con espuma 18 mm
+417.jpg	Cinta doble contacto con espuma 24 mm
+418.jpg	Cinta doble contacto con espuma 36 mm
+419.jpg	Cinta doble contacto con espuma 48 mm
+420.jpg	Prepicador manual asa de madera
+421.jpg	Triángulo para crop a dile
+422.jpg	Regla medidora de anillos
+423.jpg	Regla esquinera de encuadernación 3mm
+424.jpg	Regla anillos perfectos
+425.jpg	Regla encuadernación 5 en 1
+426.jpg	Set regla t separadora de lomos 3 mm
+427.jpg	Regla para encuadernación en l 2 cm.
+428.jpg	Regla anillos perfectos 3D con enganche
+429.jpg	Regla separadora de lomo 5 mm
+430.jpg	Regla para encuadernación en l 1,5 cm
+431.jpg	Set de reglas resalte exterior
+432.jpg	Regla para encuadernación en l 3 cm.
+433.jpg	Regla medidora de anillos 8 medidas
+434.jpg	Regla medidora de lomos
+435.jpg	Regla encuadernación calendario 12x5 cm
+436.jpg	Regla acrílica para anillas expuestas - 3 anillas
+437.jpg	Regla para encuadernación en l 1 cm
+438.jpg	Regla encuadernación post it con solapa 85x10x15 mm
+439.jpg	Regla acrílica para anillas expuestas - 2 anillas
+440.jpg	Regla acrílica para anillas expuestas - 4 anillas
+441.jpg	Regla encuadernación calendario 12x4 cm
+442.jpg	Marco encuadernación con solapa rectangular A5
+443.jpg	Marco encuadernación post it - 8,5x,85 cm
+444.jpg	Marco mini post - it con solapa 45x55 mm
+445.jpg	Marco encuadernación con solapa triangular A5
+446.jpg	Marco encuadernación para calendario 12x21 cm
+447.jpg	Marco acrílico de encuadernación tamaño A5
+448.jpg	Marco encuadernación con solapa triangular A6
+449.jpg	Set de marcos acrílicos tamaños A5 y B5
+450.jpg	Marco encuadernación con solapa rectangular A6
+451.jpg	Marco encuadernación con solapa rectangular B5
+452.jpg	Marco encuadernación con solapa triangular B5
+453.jpg	Marco acrílico de encuadernación tamaño B5
+454.jpg	Marco encuadernación mini álbum - 11,5x12x5 cm.
+455.jpg	Solapa sola tamaño A5 - 3D
+456.jpg	Marco encuadernación bloquinho - A6
+457.jpg	Marco encuadernación álbum scrap 12x21 cm
+458.jpg	Cola blanca 100gr / Acrilex
+459.jpg	Cola blanca 250gr / Acrilex
+460.jpg	Repuesto para troqueladora manual - Spyra
+461.jpg	Troqueladora y máquina de textura - Spyra
+462.jpg	Laminado en frío por metro
+463.jpg	Mix laminado en frío
+464.jpg	Micas de termolaminado carta
+465.jpg	Resma laminado en frío holográfico - efecto vidrio roto
+466.jpg	Resma laminado en frío - efecto cuero
+467.jpg	Resma laminado en frío holográfico - efecto stars
+468.jpg	Resma laminado en frío holográfico - efecto butterfly
+469.jpg	Resma laminado en frío holográfico - efecto corazones
+470.jpg	Resma laminado en frío - efecto windmill
+471.jpg	Resma laminado en frío holográfico - efecto xmas snow
+472.jpg	Resma laminado en frío holográfico - efecto bat
+473.jpg	Estampadora de tazones
+474.jpg	Estampadora plana verde 38x38 cm.
+475.jpg	Estampadora para botellas 30oz rosada
+476.jpg	Estampadora para botellas 30oz fucsia
+477.jpg	Estampadora plana 38x38 cm.
+478.jpg	Nieve / bolitas de plumavit
+479.jpg	Set 10 porta tazón sublimable para 11oz
+480.jpg	Calcetas de sublimación tamaño estándar (37-42)
+481.jpg	Bolsitas dulceras de tela sublimable
+482.jpg	5 unidades set medallas acrílicas transparentes sublimables 6,5 cm
+483.jpg	Pantuflas para sublimar
+484.jpg	20 unidades porta esferas sublimable
+485.jpg	Puzzle sublimable tamaño 18x27 cm.
+486.jpg	5 unidades set medallas acrílicas blancas sublimable 6,5 cm
+487.jpg	Marco multifotos sublimable
+488.jpg	Puzzle sublimable tamaño A4
+489.jpg	Mouse pad 18x22 cm sublimable
+490.jpg	Bolsa totebag sublimable 100% poliéster tipo crea
+491.jpg	Set tintas de sublimación alternativas
+492.jpg	Esferas acrílicas 8 cm (10 unidades)
+493.jpg	Bolsa crea 37x40cm
+494.jpg	Lanyard colores de poliéster
+495.jpg	Set de cubiertos
+496.jpg	Set acrílicos escolares
+497.jpg	Marca página acrílico transparente - unidad
+498.jpg	Huevos acrílicos 12cm
+499.jpg	Lanyard yoyo
+500.jpg	Set de 3 destapadores imantados color blanco
+501.jpg	Posavasos acrílicos - redondo
+502.jpg	Bolsa yute con asa y bolsillo de algodón 45x35x16 cm.
+503.jpg	Set de lanyards colores surtidos
+504.jpg	Posavasos acrílico - cuadrado
+505.jpg	Destacador forma de flor personalizable
+506.jpg	Paleta acrílica para topper 7cm diámetro
+507.jpg	Caja de tazones sublimables 36 unidades
+508.jpg	Botellas cantimplora pasteles
+509.jpg	Tazón sublimable blanco 11oz
+510.jpg	Tazón sublimable base de corcho y tapa 13oz
+511.jpg	Botella cantimplora sublimable blanca
+512.jpg	Tazón sublimable pastel color lila 11 oz
+513.jpg	Tazón sublimable pastel color celeste 11 oz
+514.jpg	Tazón sublimable pastel color verde 11 oz
+515.jpg	Tazón sublimable asa y fondo de color rosado
+516.jpg	Tazón sublimable pastel color crema 11 oz
+517.jpg	Cantimplora sublimable celeste
+518.jpg	Tazón sublimable asa y fondo de color negro
+519.jpg	Tazón sublimable asa y fondo de color celeste
+520.jpg	Vinilos decorativos unicolor por metro 30cm ancho
+521.jpg	Cinta-papel de traspaso por metro
+522.jpg	Vinilo decorativo blanco glossy ritrama por metro
+523.jpg	Rollo de 50m vinilo decorativo blanco - ritrama
+524.jpg	Vinilo textil por metro 50cm ancho
+525.jpg	Lámina de teflón 40x60
+526.jpg	Guantes para calor
+527.jpg	Pinza peladora tornasol
+528.jpg	Papel siliconado
+529.jpg	Dispensador de cinta térmica corte múltiple
+530.jpg	Cinta térmica azul 1 cm
+531.jpg	Plantillas para estampar calcetas
+532.jpg	Plantillas para estampar pantuflas
+533.jpg	Soporte ajustable para tazones
+534.jpg	Set 2 cinta doble contacto con espuma
+535.jpg	3 unidades láminas de teflón
+536.jpg	Set reglas alineación de prendas niño y adulto color rosada
+537.jpg	Set de herramientas - Spyra
+538.jpg	Almohadilla térmica rosado sirena para estampadora 30x30 cm.
+539.jpg	Almohadilla térmica celeste sirena para estampadora 30x30 cm.
+540.jpg	Set reglas alineación de prendas niño y adulto color turquesa
+541.jpg	Almohadilla térmica verde con corazones para estampadora 30x30 cm.
+542.jpg	Set reglas alineación de prendas niño y adulto color celeste
+543.jpg	Almohadilla térmica negro con puntos para estampadora 30x30 cm.
+544.jpg	Set reglas alineación de prendas niño y adulto color morada
+545.jpg	Bifaz por metro - 48cm ancho
+546.jpg	Caja dactic niveles
+547.jpg	Organizador de herramientas rosado
+548.jpg	Organizador de herramientas morado
+549.jpg	Organizador de herramientas menta
+550.jpg	Organizador de herramientas negro
+551.jpg	Porta lápiz organizador color celeste
+552.jpg	Caja organizadora pequeña 2 niveles celeste
+553.jpg	Caja organizadora pequeña 2 niveles blanca
+554.jpg	Porta lápiz organizador color verde
+555.jpg	Cajita de manualidades organizadora
+556.jpg	Cajita organizadora corazón color rosada
+557.jpg	Cajita organizadora corazón color menta con rosada
+558.jpg	Cajita organizadora corazón color blanca con rosada
+559.jpg	Organizador de escritorio color menta
+560.jpg	Cajita organizadora transparente broche de color verde
+561.jpg	Cajita organizadora transparente broche de color lila
+562.jpg	5 unidades dije charms navideño
+563.jpg	Regla con soporte 3D color turquesa
+564.jpg	Regla con soporte 3D color rosada
+565.jpg	Regla con soporte 3D color morado
+566.jpg	Regla con soporte 3D para zurdo color turquesa
+567.jpg	Regla con soporte 3D para zurdo color blanco
+568.jpg	Regla con soporte 3D para zurdo color morado
+569.jpg	Regla con soporte 3D para zurdo color rosado
+570.jpg	Regla con soporte 3D para zurdo color celeste
+571.jpg	Regla con soporte 3D 20 cm color turquesa
+572.jpg	Regla con soporte 3D 20 cm color rosado
+573.jpg	Regla con soporte 3D 20 cm color celeste
+574.jpg	Set de reglas de encuadernación 3D color celeste
+575.jpg	Set de reglas de encuadernación 3D color rosado
+576.jpg	Set de reglas de encuadernación 3D color morado
+577.jpg	Set de reglas complementarias en 3D para encuadernación color rosada
+578.jpg	Dispensador para masking tape color lila
+579.jpg	Dispensador para masking tape color turquesa
+580.jpg	Dispensador para masking tape color rosado
+581.jpg	Dispensador para masking tape color negro
+582.jpg	Mini paleta plegado 3D color rosada
+583.jpg	Mini paleta plegado 3D color menta
+584.jpg	Mini paleta plegado 3D color celeste
+585.jpg	Paleta plegado 3D color rosada
+586.jpg	Paleta plegado 3D color menta
+587.jpg	Paleta plegado 3D color morada
+588.jpg	Base 3D rosada para personalizar botellas y tumbler
+589.jpg	Base 3D celeste para personalizar botellas y tumbler
+590.jpg	Base 3D morado para personalizar botellas y tumbler
+591.jpg	Varita mágica 3D color celeste para pagar con tarjeta
+592.jpg	Varita mágica 3D color rosada para pagar con tarjeta
+593.jpg	Varita mágica 3D color lila para pagar con tarjeta
+594.jpg	Lápiz xl 3D cuerpo rosado desmontable (incluye tinta azul y negra)
+595.jpg	Lápiz xl 3D cuerpo amarillo desmontable (incluye tinta azul y negra)
+596.jpg	Lápiz xl 3D cuerpo lila desmontable (incluye tinta azul y negra)
+597.jpg	Lápiz xl 3D cuerpo celeste desmontable (incluye tinta azul y negra)
+598.jpg	Destapador de latas en forma de garrita color negro con rosado
+599.jpg	Regla cortadora de esquinas 3D color turquesa
+600.jpg	Regla cortadora de esquinas 3D color rosada
+601.jpg	Regla cortadora de esquinas 3D color morada
+602.jpg	Plantillas cortador circular en 3D color morado (2,5/5/6/8/10 cm)
+603.jpg	Plantillas cortador circular en 3D color negro (2,5/5/6/8/10 cm)
+604.jpg	Plantillas cortador circular en 3D color turquesa (2,5/5/6/8/10 cm)
+605.jpg	Plantillas cortador circular en 3D color blanco (2,5/5/6/8/10 cm)
+606.jpg	Plantillas cortador circular en 3D color rosado (2,5/5/6/8/10 cm)
+607.jpg	Maxi dispensador para masking tape color negro
+608.jpg	Maxi dispensador para masking tape color lila
+609.jpg	Maxi dispensador para masking tape color rosado
+610.jpg	Llavero clicker viral: arma tu llavero modelo base recta
+611.jpg	Llavero clicker viral: arma tu llavero modelo base redondeada
+612.jpg	Set 7 unidades cordón para llavero viral
+613.jpg	Maxi bolsa, 20 cordones surtidos para llavero viral
+614.jpg	Abecedario 3D 27 letras bicolor rosado llavero viral
+615.jpg	Abecedario 3D 27 letras bicolor morado llavero viral
+616.jpg	Abecedario 3D 27 letras bicolor celeste llavero viral
+617.jpg	Abecedario 3D 27 letras bicolor turquesa llavero viral
+618.jpg	Abecedario 3D 27 letras bicolor negro llavero viral
+619.jpg	Bolsa letras 350 grs colores surtidos llavero viral
+620.jpg	5 unidades maxi charms religioso N° 1
+621.jpg	5 unidades maxi charms religioso N° 2
+622.jpg	20 unidades charms corazón y mariposa surtidos
+623.jpg	20 unidades charms corazón y estrellas surtidos
+624.jpg	20 unidades charms flores surtidos
+625.jpg	20 unidades charms corazón, cuenta y mariposa surtidos
+626.jpg	5 unidades maxi charms 2026
+627.jpg	5 unidades maxi charms graduación surtidos
+628.jpg	5 unidades maxi charms salud
+629.jpg	6 unidades charms salud blanco con rosado
+630.jpg	6 unidades charms salud rosado con blanco
+631.jpg	6 unidades charms salud turquesa blanco
+632.jpg	Set 7 unidades argolla gruesa llavero cordón viral
+633.jpg	Cadena decorativa alargada para llaveros virales en mix de colores
+634.jpg	Cadena decorativa biselada para llaveros virales en mix de colores pasteles perlados
+635.jpg	Cadena decorativa biselada para llaveros virales en mix de colores
+636.jpg	Mini cadena decorativa biselada para llaveros virales en mix de colores
+637.jpg	5 unidades maxi charms pelota fútbol
+638.jpg	10 unidades dijes charms rosita
+639.jpg	10 unidades dijes charms cámara fotográfica
+640.jpg	6 unidades dije charms gamer
+641.jpg	6 unidades dije charms galletas oreo
+642.jpg	3 unidades, set de peinetas pastel en 3D
+643.jpg	Set 10 láminas de sublimación día del profesor
+644.jpg	Set 10 láminas de sublimación - día del profe
