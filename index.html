@@ -10,6 +10,7 @@
 <meta property="og:title" content="Catálogo de papelería y personalizados">
 <meta property="og:description" content="Productos con foto y precio, cuadernos, tazones, stickers e invitaciones.">
 <meta name="theme-color" content="#ffd3dd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c2255c'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23fff' stroke-width='2' stroke-dasharray='4 3'/%3E%3C/svg%3E">
 <script>
 /* ======== CONFIGURACIÓN: lo único que hay que cambiar ======== */
 const CONFIG = {
@@ -39,14 +40,14 @@ header{background:linear-gradient(90deg,#ff9fb566 50%,#0000 50%) 0 0/36px 36px,l
 .emblema{width:112px;height:112px;margin:-56px auto 8px;display:block}
 .marca{font-weight:500;font-size:1.15rem;color:var(--frutilla)}
 h1{font-size:clamp(2rem,7vw,3.1rem);font-weight:600;line-height:1.05;text-wrap:balance}
-.etiqueta p+p{margin-top:12px;color:var(--suave);font-size:1.08rem;text-wrap:balance}
+.etiqueta h1+p{margin-top:12px;color:var(--suave);font-size:1.08rem;text-wrap:balance}
 .barra{position:sticky;top:0;z-index:2;background:var(--fondo);padding-block:12px;border-bottom:2px dashed var(--rosa)}
 .barra .w{display:grid;gap:10px}
 input,select{width:100%;min-height:46px;padding:0 18px;border:2px solid #e9a3b6;border-radius:99px;background:#fff}
 input::placeholder{color:var(--suave);opacity:1}
 .tipos{display:flex;gap:8px;overflow-x:auto;padding:3px;scrollbar-width:thin;scrollbar-color:#e9a3b6 #0000}
-.tipos button{flex:none;min-height:44px;padding:0 16px;border:2px solid transparent;border-radius:99px;background:var(--c,#fff);cursor:pointer}
-.tipos button:hover{border-color:#e9a3b6}
+.tipos button{flex:none;min-height:44px;padding:0 16px;border:2px solid transparent;border-radius:99px;background:var(--c,#fff);cursor:pointer;transition:transform .15s,border-color .2s}
+.tipos button:hover{border-color:#e9a3b6}.tipos button:active{transform:scale(.95)}
 .tipos button[aria-pressed=true]{border-color:var(--tinta);font-weight:600}
 main{padding-block:20px 56px}
 #cuenta{color:var(--suave)}
@@ -64,8 +65,8 @@ h2{font-size:clamp(1.5rem,4.5vw,2rem);font-weight:600;line-height:1.15}
 h3{font-size:1.02rem;font-weight:500;line-height:1.25;margin:12px 6px 4px;overflow-wrap:anywhere}
 .prod small{margin:0 6px 6px;font-size:.88rem;color:var(--suave)}
 .precio{margin:auto 6px 10px;font-size:1.35rem;font-weight:600;color:var(--frutilla)}
-.pedir,.mas{display:grid;place-items:center;min-height:44px;padding:0 18px;border:0;border-radius:14px;background:var(--frutilla);color:#fff;font-weight:500;text-decoration:none;cursor:pointer;transition:background .2s}
-.pedir:hover{background:#9c1a48}.pedir:active{transform:scale(.98)}
+.pedir,.mas{display:grid;place-items:center;min-height:44px;padding:0 18px;border:0;border-radius:14px;background:var(--frutilla);color:#fff;font-weight:500;text-decoration:none;cursor:pointer;transition:background .2s,transform .15s}
+.pedir:hover{background:#9c1a48}.pedir:active,.mas:active{transform:scale(.97)}
 .mas{margin:20px auto 0;background:#fff;color:var(--frutilla);border:2px solid var(--frutilla)}.mas:hover{background:var(--rosa)}
 .lista{list-style:none;padding:0;margin-top:14px;columns:2 320px;column-gap:36px}
 .lista li{break-inside:avoid;border-bottom:2px dashed var(--rosa)}
@@ -90,6 +91,19 @@ dialog h2{font-size:1.35rem;margin:16px 6px 8px}dialog p{margin:0 6px 12px}
 blockquote{margin:0 6px 12px;padding:12px;background:var(--fondo);border-radius:12px;white-space:pre-line}
 .cerrar{display:block;width:100%;min-height:44px;margin-top:6px;border:0;background:none;cursor:pointer;border-radius:14px}.cerrar:hover{background:var(--fondo)}
 footer{background:var(--rosa);padding-block:34px;text-align:center}footer .pedir{display:inline-grid;margin:14px 0}
+@media(prefers-reduced-motion:no-preference){
+.etiqueta>div>*{animation:sube .6s cubic-bezier(.22,.8,.3,1) backwards}.etiqueta>div>:nth-child(2){animation-delay:.08s}.etiqueta>div>:nth-child(3){animation-delay:.15s}.etiqueta>div>:nth-child(4){animation-delay:.22s}
+.etiqueta>div>#emblema{animation:salta .7s cubic-bezier(.3,1.5,.5,1) backwards}
+.emblema{transition:transform .5s cubic-bezier(.3,1.5,.5,1)}.etiqueta:hover .emblema{transform:rotate(-12deg)}
+.espera :is(.prod,.pack,.coti,.pasos){opacity:0}
+.entra :is(.prod,.pack,.coti,.pasos){animation:sube .5s cubic-bezier(.22,.8,.3,1) calc(var(--n,7)*45ms) backwards}
+.entra :is(.coti,.pasos,.prod:nth-child(1),.pack:nth-child(1)){--n:0}.entra :is(.prod,.pack):nth-child(2){--n:1}.entra :is(.prod,.pack):nth-child(3){--n:2}.entra :is(.prod,.pack):nth-child(4){--n:3}.entra .prod:nth-child(5){--n:4}.entra .prod:nth-child(6){--n:5}.entra .prod:nth-child(7){--n:6}
+dialog,dialog::backdrop{opacity:0;transition:opacity .22s ease-out,transform .22s ease-out,overlay .22s allow-discrete,display .22s allow-discrete}
+dialog{transform:translateY(14px) scale(.98)}dialog[open]{opacity:1;transform:none}dialog[open]::backdrop{opacity:1}
+@starting-style{dialog[open]{opacity:0;transform:translateY(14px) scale(.98)}dialog[open]::backdrop{opacity:0}}
+}
+@keyframes sube{from{opacity:0;transform:translateY(12px)}}
+@keyframes salta{from{opacity:0;transform:scale(.8)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -108,8 +122,9 @@ footer{background:var(--rosa);padding-block:34px;text-align:center}footer .pedir
 <p id="cuenta" aria-live="polite"></p>
 <div id="secciones"></div>
 <p id="vacio" hidden>No encontré ese producto. Prueba con otra palabra.</p>
+<button class="mas" id="entodo" data-cat="" hidden>Buscar en todo el catálogo</button>
 <div id="extra">
-<section id="invitaciones"><h2>Invitaciones de matrimonio y fiestas</h2><p class="intro">Elige formato, acabado y cantidad. El precio cambia al tiro.</p>
+<section id="invitaciones" data-busca="invitaciones invitacion tarjetas partes de matrimonio boda bautizo fiestas cumpleanos"><h2>Invitaciones de matrimonio y fiestas</h2><p class="intro">Elige formato, acabado y cantidad. El precio cambia al tiro.</p>
 <form class="coti" id="coti" autocomplete="off">
 <label>Formato<select id="formato"></select></label>
 <label>Acabado<select id="acabado"></select></label>
@@ -132,21 +147,28 @@ const DATOS = {"productos":[[0,10,"10 llavero álbum fotos PVC",12190,10,0,0],[1
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt()};`);
 const plata = n => "$" + String(n).replace(/\B(?=(\d{3})+$)/g, ".");
-const plano = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const plano = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ces\b/g, "z");
+const SINON = { tazon: "taza", cuaderno: "libreta croquera", sticker: "calcomania pegatina" }; // otras palabras para lo mismo
+const indice = t => { t = plano(t); return Object.keys(SINON).reduce((s, k) => t.includes(k) ? s + " " + SINON[k] : s, t); };
 const PERS = "Personalizados", CUAD = "Cuadernos y agendas", CATS = [PERS, CUAD, ...DATOS.categorias], MUESTRA = 8;
 
 const items = [
   ...DATOS.creaciones.filter(c => c[4] !== null).map(c => ({ foto: c[4], cat: c[5] ? CUAD : PERS, nom: c[1], sub: c[2], pre: c[3], txt: c[2] + (c[5] ? ". La foto muestra los materiales. El tuyo va armado y con tu nombre en la tapa." : ". La foto muestra el producto sin diseño: el tuyo va con tu nombre, foto o logo.") })),
   ...DATOS.productos.map(([foto, c, nom, pre, u, desde, ago]) => ({ foto, cat: DATOS.categorias[c], nom, sub: ago ? "Agotado por ahora" : "", pre, desde, txt: (u > 1 ? `Trae ${u} unidades. ` : "") + (ago ? "Agotado por ahora, pregunta cuándo llega." : desde ? "El precio cambia según la medida." : "") })),
-].map(p => ({ ...p, precio: (p.desde ? "Desde " : "") + plata(p.pre), busca: plano(p.nom + " " + p.sub + " " + p.cat) }));
-const lista = DATOS.creaciones.filter(c => c[4] === null).map(c => ({ nom: c[1], sub: c[2], precio: plata(c[3]), busca: plano(c.slice(0, 3).join(" ") + " personalizados") }));
+].map(p => ({ ...p, precio: (p.desde ? "Desde " : "") + plata(p.pre), busca: indice(p.nom + " " + p.sub + " " + p.cat) }));
+const lista = DATOS.creaciones.filter(c => c[4] === null).map(c => ({ nom: c[1], sub: c[2], precio: plata(c[3]), busca: indice(c.slice(0, 3).join(" ") + " personalizados") }));
 const color = c => "c" + CATS.indexOf(c) % 5, pedido = p => `¡Hola! Quiero pedir: ${p.nom}${p.cat === PERS || p.cat === CUAD || !p.cat ? ` (${p.sub})` : ""}, ${p.precio}`;
 
 const tarjeta = p => `<li class="prod ${color(p.cat)}"><button class="foto" data-i="${items.indexOf(p)}" aria-label="Ver ${esc(p.nom)}"><img src="fotos/${p.foto}.jpg" alt="" loading="lazy" width="480" height="480"></button><h3>${esc(p.nom)}</h3>${p.sub ? `<small>${esc(p.sub)}</small>` : ""}<p class="precio">${p.precio}</p><a class="pedir" data-wa="${esc(pedido(p))}" aria-label="Pedir ${esc(p.nom)}">Pedir</a></li>`;
 const fila = p => `<li><a href="#contacto" data-wa="${esc(pedido(p))}"><span>${esc(p.nom)}<small>${esc(p.sub)}</small></span><b>${p.precio}</b></a></li>`;
 
+/* Las tarjetas entran escalonadas la primera vez que la sección aparece en pantalla */
+const quieto = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const ojo = new IntersectionObserver(l => l.forEach(({ isIntersecting, target: s }) => { if (isIntersecting) { s.classList.replace("espera", "entra"); ojo.unobserve(s); } }), { rootMargin: "0px 0px -60px" });
+const aparecer = s => { if (!quieto && !s.classList.contains("entra")) { s.classList.add("espera"); ojo.observe(s); } };
+
 let cat = "";
-function pintar() {
+function pintar(anima) {
   const palabras = plano($("#buscar").value).split(/\s+/).filter(Boolean).map(w => w.length > 4 ? w.replace(/(es|s)$/, "") : w);
   const va = p => palabras.every(w => p.busca.includes(w)), libre = !cat && !palabras.length;
   let n = 0;
@@ -156,14 +178,22 @@ function pintar() {
     if (!l.length && !l2.length) return "";
     return `<section><h2>${c}</h2>${c === PERS ? '<p class="intro">Los hacemos con tu nombre, tu foto o tu logo. Las fotos muestran el producto antes de ponerle el diseño.</p>' : c === CUAD ? '<p class="intro">Los armamos con tu nombre y el diseño que elijas en la tapa. Las fotos muestran los materiales.</p>' : ""}<ul class="grilla">${(libre ? l.slice(0, MUESTRA) : l).map(tarjeta).join("")}</ul>${libre && l.length > MUESTRA ? `<button class="mas" data-cat="${c}">Ver los ${l.length + l2.length} de ${c.toLowerCase()}</button>` : l2.length ? `<h3 class="sub">También hacemos</h3><ul class="lista">${l2.map(fila).join("")}</ul>` : ""}</section>`;
   }).join("");
-  $("#cuenta").textContent = n + (n === 1 ? " producto" : " productos");
-  $("#vacio").hidden = n > 0;
-  $("#extra").hidden = !(libre || cat === PERS && !palabras.length);
+  const base = libre || cat === PERS && !palabras.length;
+  $$("#extra section").forEach(s => s.hidden = !(base || palabras.length && (!cat || cat === PERS) && s.dataset.busca && va(s.dataset)));
+  const nada = !n && !$("#extra section:not([hidden])");
+  $("#cuenta").textContent = n || nada ? n + (n === 1 ? " producto" : " productos") : "";
+  $("#vacio").hidden = !nada; $("#entodo").hidden = !(nada && cat);
   $$("#tipos button").forEach(b => b.setAttribute("aria-pressed", b.dataset.cat === cat));
   enlazar($("#secciones"));
+  if (anima) $$("main section:not([hidden])").forEach(aparecer);
 }
 const arriba = () => { const y = $("main").offsetTop - $("#barra").offsetHeight; if (scrollY > y) scrollTo({ top: y, behavior: "instant" }); };
-const elegir = c => { cat = c; pintar(); arriba(); $("#tipos [aria-pressed=true]").scrollIntoView({ block: "nearest", inline: "center" }); };
+/* La categoría queda en la dirección: funciona "atrás" y se puede mandar el enlace de una sola categoría */
+const ancla = c => c && "#" + plano(c).replace(/\W+/g, "-");
+const leer = () => cat = CATS.find(c => ancla(c) === location.hash) || "";
+const centrar = () => { const t = $("#tipos"), b = $("#tipos [aria-pressed=true]"); t.scrollTo({ left: b.offsetLeft - t.offsetLeft - (t.clientWidth - b.offsetWidth) / 2, behavior: quieto ? "instant" : "smooth" }); };
+const elegir = c => { if (c !== cat) history.pushState(null, "", ancla(c) || location.pathname); cat = c; pintar(true); arriba(); centrar(); };
+onpopstate = () => { leer(); pintar(); centrar(); };
 
 function wa(a, msj) {
   a.dataset.wa = msj;
@@ -195,6 +225,7 @@ $("#formato").innerHTML = opciones(FMT.map((t, i) => `${t}: ${med(i)}`)); $("#fo
 $("#acabado").innerHTML = opciones(ACAB); $("#acabado").value = 1;
 function cotizar() {
   const f = +$("#formato").value, a = +$("#acabado").value, n = Math.min(1000, Math.max(1, Math.floor(+$("#cantidad").value) || 1)), u = precioInv(f, a, n);
+  if (!quieto && $("#total").textContent) $("#total").animate([{ opacity: .3, transform: "translateY(5px)" }, {}], { duration: 220, easing: "ease-out" });
   $("#total").textContent = plata(u * n); $("#cu").textContent = `${plata(u)} cada una, por ${n}, sin despacho`;
   wa($("#pedirInv"), `¡Hola! Quiero cotizar invitaciones.\nFormato: ${FMT[f]}, ${med(f)}\nAcabado: ${ACAB[a]}\nCantidad: ${n}\nPrecio de referencia: ${plata(u * n)}, sin despacho`);
 }
@@ -210,7 +241,8 @@ $("#marca").textContent = CONFIG.nombre; $("#titulo").textContent = CONFIG.titul
 $("#datos").textContent = "Escríbenos con tu idea, la cantidad y la fecha." + (CONFIG.comuna ? ` Estamos en ${CONFIG.comuna}.` : "") + (CONFIG.instagram ? ` Instagram: @${CONFIG.instagram}` : "");
 $("#tipos").innerHTML = ["", ...CATS].map(c => `<button data-cat="${c}" class="${c ? color(c) : ""}">${c || "Todo"}</button>`).join("");
 $("#buscar").oninput = () => { pintar(); arriba(); };
-pintar(); enlazar(document);
+$("#packs").dataset.busca = plano($("#packs").textContent);
+leer(); pintar(true); enlazar(document); if (cat) centrar();
 }
 </script>
 </body>
